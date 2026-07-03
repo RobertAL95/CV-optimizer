@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactCompiler: true,
+  // Obliga a Turbopack a procesar e inyectar correctamente el SDK moderno de Google en el build de producción
+  transpilePackages: ['@google/genai'],
 };
 
 export default nextConfig;
